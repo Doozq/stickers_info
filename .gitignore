@@ -1,0 +1,7 @@
+/.venv
+/profiles
+/unknown_errors.txt
+/__pycache__
+config.py
+logs
+profiles
